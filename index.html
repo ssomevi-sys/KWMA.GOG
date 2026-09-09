@@ -840,12 +840,11 @@ const FIREBASE_CONFIG = {
   projectId: "krachi-municipal-assembly",
   storageBucket: "krachi-municipal-assembly.firebasestorage.app",
   messagingSenderId: "756535039242",
-  appId: "1:756535039242:web:14ec0a566b3e6fab8496f3",
-  measurementId: "G-5WMQSZ6TLE"
+  appId: "1:756535039242:web:14ec0a566b3e6fab8496f3"
 };
 
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
+const DEFAULT_PASSCODE = "kwma2026"; // used only the very first time the site ever runs — change it from Staff Portal → Settings afterwards
+document.getElementById('yearNow').textContent = new Date().getFullYear();
 
 /* ---------------- storage helpers ----------------
    Reads/writes go to Firebase Realtime Database when it's configured,
